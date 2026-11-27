@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Stick Monkey — Grow the Golden Staff, Bridge the Abyss</title>
+
+<meta name="description" content="Hold to stretch the magic staff, let go to drop a bridge and watch the little monkey king walk across. Perfect landings, star pickups, drifting pillars and two jungle bosses across six themed chapters.">
+<meta name="keywords" content="stick monkey game, golden staff game, html5 mini game, one touch game, monkey king browser game, casual skill game, bridge puzzle game">
+
+<!-- Open Graph / rich preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="pipygames.com">
+<meta property="og:title" content="Stick Monkey — Grow the Golden Staff!">
+<meta property="og:description" content="Hold to stretch the golden staff, release to bridge the abyss and cross six wild lands.">
+<meta property="og:image" content="assets/images/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://pipygames.com/stick-monkey/">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stick Monkey — Grow the Golden Staff!">
+<meta name="twitter:description" content="One-touch crossing game with six themed chapters and two bosses, playable on desktop and mobile.">
+<meta name="twitter:image" content="assets/images/cover.jpg">
+
+<meta name="theme-color" content="#1d3a22">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23234a24'/%3E%3Cpath d='M32 8l6 18h18l-14 11 5 19-15-11-15 11 5-19L8 26h18z' fill='%23ffd45e' stroke='%236b3d0c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- portrait play field: the canvas is letterboxed inside a painted page -->
+<div id="stage">
+  <canvas id="game" width="1080" height="1920"></canvas>
+</div>
+<div id="ui" data-phase="boot"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
